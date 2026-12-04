@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03 14:04 UTC",
-  "total": 259,
+  "updated_at": "2026-12-04 09:22 UTC",
+  "total": 260,
   "items": [
     {
       "id": 9,
@@ -3648,6 +3648,24 @@
       "notification_logs": [],
       "is_relevant": false,
       "is_excluded": false
+    },
+    {
+      "id": 339,
+      "title": "2027년도 국산양자컴퓨터 그랜드제조챌린지사업",
+      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituDetailView.do?bsnsSn=024837",
+      "source": "iris",
+      "category": "과학기술정보통신부 > 한국연구재단",
+      "deadline": "2026-12-28",
+      "posted_date": "2026-12-04",
+      "description": "과학기술정보통신부 공고 제 2026 – 1137 호 2027 년도 「 국산양자컴퓨터 그랜드 제조 챌린지 」 사업 신규과제 공모 과학기술정보통신부가 추진하는 「 국산 양자컴퓨터 그랜드 제조 챌린지 」 의 신규과제를 아래와 같이 공모하오니 관심 있는 연구자들의 많은 참여 바랍니다 . 2026 년 12 월 04 일 < 주무부처 > 부총리 겸 과학기술정보통신부 장관 배 경 훈 < 전문기관 > 한국연구재단 이사장 홍 원 화",
+      "budget": null,
+      "attachments": "붙임2 연구개발계획서 양식.zip (265.9KB)\n붙임3 별첨자료 서식.hwpx (114.7KB)\n붙임4 참고자료.zip (4283.8KB)",
+      "detail_fetched": true,
+      "is_notified": false,
+      "created_at": "2026-12-04T09:22:37.816105",
+      "notification_logs": [],
+      "is_relevant": false,
+      "is_excluded": true
     },
     {
       "id": 337,

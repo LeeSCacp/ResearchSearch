@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03 14:04 UTC",
+  "generated_at": "2026-12-04 09:22 UTC",
   "labels": {
     "interest": {
       "label_kr": "관심 분야 통합",
@@ -61,7 +61,7 @@
           "next_window_high": "2027-05-12",
           "confidence": "low",
           "prep_start": "2027-04-16",
-          "days_until_prep": 134,
+          "days_until_prep": 133,
           "prep_basis": "seasonal",
           "urgency": "low",
           "likely_discontinued": false
@@ -84,7 +84,7 @@
           "next_window_high": "2027-12-02",
           "confidence": "low",
           "prep_start": "2027-02-14",
-          "days_until_prep": 73,
+          "days_until_prep": 72,
           "prep_basis": "seasonal",
           "urgency": "medium",
           "likely_discontinued": false
@@ -107,7 +107,7 @@
           "next_window_high": "2027-02-16",
           "confidence": "high",
           "prep_start": "2026-12-08",
-          "days_until_prep": 5,
+          "days_until_prep": 4,
           "prep_basis": "predicted",
           "urgency": "high",
           "likely_discontinued": false
@@ -130,7 +130,7 @@
           "next_window_high": "2027-06-03",
           "confidence": "low",
           "prep_start": "2027-03-16",
-          "days_until_prep": 103,
+          "days_until_prep": 102,
           "prep_basis": "seasonal",
           "urgency": "low",
           "likely_discontinued": false
@@ -153,7 +153,7 @@
           "next_window_high": "2027-08-25",
           "confidence": "high",
           "prep_start": "2027-06-10",
-          "days_until_prep": 189,
+          "days_until_prep": 188,
           "prep_basis": "predicted",
           "urgency": "low",
           "likely_discontinued": true
@@ -176,7 +176,7 @@
           "next_window_high": "2027-08-25",
           "confidence": "high",
           "prep_start": "2027-06-10",
-          "days_until_prep": 189,
+          "days_until_prep": 188,
           "prep_basis": "predicted",
           "urgency": "low",
           "likely_discontinued": true
@@ -199,7 +199,7 @@
           "next_window_high": "2027-06-06",
           "confidence": "high",
           "prep_start": "2027-03-03",
-          "days_until_prep": 90,
+          "days_until_prep": 89,
           "prep_basis": "predicted",
           "urgency": "medium",
           "likely_discontinued": false
@@ -222,7 +222,7 @@
           "next_window_high": "2027-01-10",
           "confidence": "low",
           "prep_start": "2027-01-14",
-          "days_until_prep": 42,
+          "days_until_prep": 41,
           "prep_basis": "seasonal",
           "urgency": "medium",
           "likely_discontinued": true
@@ -245,7 +245,7 @@
           "next_window_high": null,
           "confidence": "high",
           "prep_start": "2027-06-09",
-          "days_until_prep": 188,
+          "days_until_prep": 187,
           "prep_basis": "predicted",
           "urgency": "low",
           "likely_discontinued": true
@@ -268,7 +268,7 @@
           "next_window_high": "2027-06-24",
           "confidence": "high",
           "prep_start": "2027-04-18",
-          "days_until_prep": 136,
+          "days_until_prep": 135,
           "prep_basis": "predicted",
           "urgency": "low",
           "likely_discontinued": true
@@ -291,7 +291,7 @@
           "next_window_high": "2027-03-16",
           "confidence": "high",
           "prep_start": "2027-01-27",
-          "days_until_prep": 55,
+          "days_until_prep": 54,
           "prep_basis": "predicted",
           "urgency": "medium",
           "likely_discontinued": true
@@ -314,9 +314,9 @@
           "next_window_high": "2027-02-09",
           "confidence": "medium",
           "prep_start": "2026-12-03",
-          "days_until_prep": 0,
+          "days_until_prep": -1,
           "prep_basis": "predicted",
-          "urgency": "high",
+          "urgency": "critical",
           "likely_discontinued": true
         },
         {
@@ -337,7 +337,7 @@
           "next_window_high": "2027-03-15",
           "confidence": "high",
           "prep_start": "2027-01-25",
-          "days_until_prep": 53,
+          "days_until_prep": 52,
           "prep_basis": "predicted",
           "urgency": "medium",
           "likely_discontinued": false
@@ -360,10 +360,10 @@
           "next_window_high": "2026-12-09",
           "confidence": "high",
           "prep_start": "2026-09-05",
-          "days_until_prep": -89,
+          "days_until_prep": -90,
           "prep_basis": "predicted",
           "urgency": "critical",
-          "likely_discontinued": false
+          "likely_discontinued": true
         },
         {
           "title_sample": "2021년 인문사회연구소지원사업 신규과제 재공고(성과확산센터)",
@@ -383,7 +383,7 @@
           "next_window_high": null,
           "confidence": null,
           "prep_start": "2027-05-16",
-          "days_until_prep": 164,
+          "days_until_prep": 163,
           "prep_basis": "seasonal",
           "urgency": "low",
           "likely_discontinued": true
@@ -406,7 +406,7 @@
           "next_window_high": null,
           "confidence": null,
           "prep_start": "2027-03-16",
-          "days_until_prep": 103,
+          "days_until_prep": 102,
           "prep_basis": "seasonal",
           "urgency": "low",
           "likely_discontinued": true
@@ -429,7 +429,7 @@
           "next_window_high": null,
           "confidence": null,
           "prep_start": "2027-02-14",
-          "days_until_prep": 73,
+          "days_until_prep": 72,
           "prep_basis": "seasonal",
           "urgency": "medium",
           "likely_discontinued": true
@@ -452,7 +452,7 @@
           "next_window_high": null,
           "confidence": null,
           "prep_start": "2027-04-16",
-          "days_until_prep": 134,
+          "days_until_prep": 133,
           "prep_basis": "seasonal",
           "urgency": "low",
           "likely_discontinued": true
@@ -475,7 +475,7 @@
           "next_window_high": null,
           "confidence": null,
           "prep_start": "2026-12-17",
-          "days_until_prep": 14,
+          "days_until_prep": 13,
           "prep_basis": "seasonal",
           "urgency": "high",
           "likely_discontinued": true
@@ -498,7 +498,7 @@
           "next_window_high": null,
           "confidence": null,
           "prep_start": "2027-01-14",
-          "days_until_prep": 42,
+          "days_until_prep": 41,
           "prep_basis": "seasonal",
           "urgency": "medium",
           "likely_discontinued": true
@@ -521,7 +521,7 @@
           "next_window_high": null,
           "confidence": null,
           "prep_start": "2026-11-16",
-          "days_until_prep": -17,
+          "days_until_prep": -18,
           "prep_basis": "seasonal",
           "urgency": "critical",
           "likely_discontinued": true
@@ -544,7 +544,7 @@
           "next_window_high": null,
           "confidence": null,
           "prep_start": "2027-04-16",
-          "days_until_prep": 134,
+          "days_until_prep": 133,
           "prep_basis": "seasonal",
           "urgency": "low",
           "likely_discontinued": true
@@ -567,7 +567,7 @@
           "next_window_high": null,
           "confidence": null,
           "prep_start": "2027-04-16",
-          "days_until_prep": 134,
+          "days_until_prep": 133,
           "prep_basis": "seasonal",
           "urgency": "low",
           "likely_discontinued": false
@@ -590,36 +590,13 @@
           "next_window_high": null,
           "confidence": null,
           "prep_start": "2027-01-14",
-          "days_until_prep": 42,
+          "days_until_prep": 41,
           "prep_basis": "seasonal",
           "urgency": "medium",
           "likely_discontinued": false
         }
       ],
       "action_required": [
-        {
-          "title_sample": "｢인문사회 융합인재양성사업｣ 컨소시엄 선정 공고",
-          "title_normalized": "｢인문사회 융합인재양성사업｣ 컨소시엄 선정",
-          "category": "교육·인력양성사업 > 인문사회 융합인재 양성사업",
-          "occurrences": 3,
-          "first_posted": "2023-04-11",
-          "last_posted": "2025-02-05",
-          "peak_month": 4,
-          "posting_consistency": "stable",
-          "posting_month_stdev": 1.0,
-          "avg_interval_days": 333,
-          "stdev_interval_days": 6.0,
-          "avg_deadline_days": 59.0,
-          "next_predicted": "2026-12-03",
-          "next_window_low": "2026-11-27",
-          "next_window_high": "2026-12-09",
-          "confidence": "high",
-          "prep_start": "2026-09-05",
-          "days_until_prep": -89,
-          "prep_basis": "predicted",
-          "urgency": "critical",
-          "likely_discontinued": false
-        },
         {
           "title_sample": "2026년도 인문사회분야 학술연구지원사업 신규과제 공고",
           "title_normalized": "인문사회분야 학술연구지원사업",
@@ -638,7 +615,7 @@
           "next_window_high": "2027-02-16",
           "confidence": "high",
           "prep_start": "2026-12-08",
-          "days_until_prep": 5,
+          "days_until_prep": 4,
           "prep_basis": "predicted",
           "urgency": "high",
           "likely_discontinued": false
@@ -661,7 +638,7 @@
           "next_window_high": null,
           "confidence": null,
           "prep_start": "2027-01-14",
-          "days_until_prep": 42,
+          "days_until_prep": 41,
           "prep_basis": "seasonal",
           "urgency": "medium",
           "likely_discontinued": false
@@ -684,7 +661,7 @@
           "next_window_high": "2027-03-15",
           "confidence": "high",
           "prep_start": "2027-01-25",
-          "days_until_prep": 53,
+          "days_until_prep": 52,
           "prep_basis": "predicted",
           "urgency": "medium",
           "likely_discontinued": false
@@ -707,7 +684,7 @@
           "next_window_high": "2027-12-02",
           "confidence": "low",
           "prep_start": "2027-02-14",
-          "days_until_prep": 73,
+          "days_until_prep": 72,
           "prep_basis": "seasonal",
           "urgency": "medium",
           "likely_discontinued": false
@@ -730,7 +707,7 @@
           "next_window_high": "2027-06-06",
           "confidence": "high",
           "prep_start": "2027-03-03",
-          "days_until_prep": 90,
+          "days_until_prep": 89,
           "prep_basis": "predicted",
           "urgency": "medium",
           "likely_discontinued": false
@@ -1111,7 +1088,7 @@
           "next_window_high": "2027-05-12",
           "confidence": "low",
           "prep_start": "2027-04-16",
-          "days_until_prep": 134,
+          "days_until_prep": 133,
           "prep_basis": "seasonal",
           "urgency": "low",
           "likely_discontinued": false
@@ -1134,7 +1111,7 @@
           "next_window_high": "2027-12-02",
           "confidence": "low",
           "prep_start": "2027-02-14",
-          "days_until_prep": 73,
+          "days_until_prep": 72,
           "prep_basis": "seasonal",
           "urgency": "medium",
           "likely_discontinued": false
@@ -1157,7 +1134,7 @@
           "next_window_high": "2027-02-16",
           "confidence": "high",
           "prep_start": "2026-12-08",
-          "days_until_prep": 5,
+          "days_until_prep": 4,
           "prep_basis": "predicted",
           "urgency": "high",
           "likely_discontinued": false
@@ -1180,7 +1157,7 @@
           "next_window_high": "2027-06-03",
           "confidence": "low",
           "prep_start": "2027-03-16",
-          "days_until_prep": 103,
+          "days_until_prep": 102,
           "prep_basis": "seasonal",
           "urgency": "low",
           "likely_discontinued": false
@@ -1203,7 +1180,7 @@
           "next_window_high": "2027-08-25",
           "confidence": "high",
           "prep_start": "2027-06-10",
-          "days_until_prep": 189,
+          "days_until_prep": 188,
           "prep_basis": "predicted",
           "urgency": "low",
           "likely_discontinued": true
@@ -1226,7 +1203,7 @@
           "next_window_high": "2027-08-25",
           "confidence": "high",
           "prep_start": "2027-06-10",
-          "days_until_prep": 189,
+          "days_until_prep": 188,
           "prep_basis": "predicted",
           "urgency": "low",
           "likely_discontinued": true
@@ -1249,7 +1226,7 @@
           "next_window_high": "2027-06-06",
           "confidence": "high",
           "prep_start": "2027-03-03",
-          "days_until_prep": 90,
+          "days_until_prep": 89,
           "prep_basis": "predicted",
           "urgency": "medium",
           "likely_discontinued": false
@@ -1272,7 +1249,7 @@
           "next_window_high": "2027-01-10",
           "confidence": "low",
           "prep_start": "2027-01-14",
-          "days_until_prep": 42,
+          "days_until_prep": 41,
           "prep_basis": "seasonal",
           "urgency": "medium",
           "likely_discontinued": true
@@ -1295,7 +1272,7 @@
           "next_window_high": null,
           "confidence": "high",
           "prep_start": "2027-06-09",
-          "days_until_prep": 188,
+          "days_until_prep": 187,
           "prep_basis": "predicted",
           "urgency": "low",
           "likely_discontinued": true
@@ -1318,7 +1295,7 @@
           "next_window_high": "2027-06-24",
           "confidence": "high",
           "prep_start": "2027-04-18",
-          "days_until_prep": 136,
+          "days_until_prep": 135,
           "prep_basis": "predicted",
           "urgency": "low",
           "likely_discontinued": true
@@ -1341,7 +1318,7 @@
           "next_window_high": "2027-03-16",
           "confidence": "high",
           "prep_start": "2027-01-27",
-          "days_until_prep": 55,
+          "days_until_prep": 54,
           "prep_basis": "predicted",
           "urgency": "medium",
           "likely_discontinued": true
@@ -1364,7 +1341,7 @@
           "next_window_high": "2027-03-15",
           "confidence": "high",
           "prep_start": "2027-01-25",
-          "days_until_prep": 53,
+          "days_until_prep": 52,
           "prep_basis": "predicted",
           "urgency": "medium",
           "likely_discontinued": false
@@ -1387,10 +1364,10 @@
           "next_window_high": "2026-12-09",
           "confidence": "high",
           "prep_start": "2026-09-05",
-          "days_until_prep": -89,
+          "days_until_prep": -90,
           "prep_basis": "predicted",
           "urgency": "critical",
-          "likely_discontinued": false
+          "likely_discontinued": true
         },
         {
           "title_sample": "2021년 인문사회연구소지원사업 신규과제 재공고(성과확산센터)",
@@ -1410,7 +1387,7 @@
           "next_window_high": null,
           "confidence": null,
           "prep_start": "2027-05-16",
-          "days_until_prep": 164,
+          "days_until_prep": 163,
           "prep_basis": "seasonal",
           "urgency": "low",
           "likely_discontinued": true
@@ -1433,7 +1410,7 @@
           "next_window_high": null,
           "confidence": null,
           "prep_start": "2027-03-16",
-          "days_until_prep": 103,
+          "days_until_prep": 102,
           "prep_basis": "seasonal",
           "urgency": "low",
           "likely_discontinued": true
@@ -1456,7 +1433,7 @@
           "next_window_high": null,
           "confidence": null,
           "prep_start": "2027-02-14",
-          "days_until_prep": 73,
+          "days_until_prep": 72,
           "prep_basis": "seasonal",
           "urgency": "medium",
           "likely_discontinued": true
@@ -1479,7 +1456,7 @@
           "next_window_high": null,
           "confidence": null,
           "prep_start": "2027-04-16",
-          "days_until_prep": 134,
+          "days_until_prep": 133,
           "prep_basis": "seasonal",
           "urgency": "low",
           "likely_discontinued": true
@@ -1502,7 +1479,7 @@
           "next_window_high": null,
           "confidence": null,
           "prep_start": "2026-12-17",
-          "days_until_prep": 14,
+          "days_until_prep": 13,
           "prep_basis": "seasonal",
           "urgency": "high",
           "likely_discontinued": true
@@ -1525,7 +1502,7 @@
           "next_window_high": null,
           "confidence": null,
           "prep_start": "2027-01-14",
-          "days_until_prep": 42,
+          "days_until_prep": 41,
           "prep_basis": "seasonal",
           "urgency": "medium",
           "likely_discontinued": true
@@ -1548,7 +1525,7 @@
           "next_window_high": null,
           "confidence": null,
           "prep_start": "2027-04-16",
-          "days_until_prep": 134,
+          "days_until_prep": 133,
           "prep_basis": "seasonal",
           "urgency": "low",
           "likely_discontinued": true
@@ -1571,7 +1548,7 @@
           "next_window_high": null,
           "confidence": null,
           "prep_start": "2027-04-16",
-          "days_until_prep": 134,
+          "days_until_prep": 133,
           "prep_basis": "seasonal",
           "urgency": "low",
           "likely_discontinued": false
@@ -1594,36 +1571,13 @@
           "next_window_high": null,
           "confidence": null,
           "prep_start": "2027-01-14",
-          "days_until_prep": 42,
+          "days_until_prep": 41,
           "prep_basis": "seasonal",
           "urgency": "medium",
           "likely_discontinued": false
         }
       ],
       "action_required": [
-        {
-          "title_sample": "｢인문사회 융합인재양성사업｣ 컨소시엄 선정 공고",
-          "title_normalized": "｢인문사회 융합인재양성사업｣ 컨소시엄 선정",
-          "category": "교육·인력양성사업 > 인문사회 융합인재 양성사업",
-          "occurrences": 3,
-          "first_posted": "2023-04-11",
-          "last_posted": "2025-02-05",
-          "peak_month": 4,
-          "posting_consistency": "stable",
-          "posting_month_stdev": 1.0,
-          "avg_interval_days": 333,
-          "stdev_interval_days": 6.0,
-          "avg_deadline_days": 59.0,
-          "next_predicted": "2026-12-03",
-          "next_window_low": "2026-11-27",
-          "next_window_high": "2026-12-09",
-          "confidence": "high",
-          "prep_start": "2026-09-05",
-          "days_until_prep": -89,
-          "prep_basis": "predicted",
-          "urgency": "critical",
-          "likely_discontinued": false
-        },
         {
           "title_sample": "2026년도 인문사회분야 학술연구지원사업 신규과제 공고",
           "title_normalized": "인문사회분야 학술연구지원사업",
@@ -1642,7 +1596,7 @@
           "next_window_high": "2027-02-16",
           "confidence": "high",
           "prep_start": "2026-12-08",
-          "days_until_prep": 5,
+          "days_until_prep": 4,
           "prep_basis": "predicted",
           "urgency": "high",
           "likely_discontinued": false
@@ -1665,7 +1619,7 @@
           "next_window_high": null,
           "confidence": null,
           "prep_start": "2027-01-14",
-          "days_until_prep": 42,
+          "days_until_prep": 41,
           "prep_basis": "seasonal",
           "urgency": "medium",
           "likely_discontinued": false
@@ -1688,7 +1642,7 @@
           "next_window_high": "2027-03-15",
           "confidence": "high",
           "prep_start": "2027-01-25",
-          "days_until_prep": 53,
+          "days_until_prep": 52,
           "prep_basis": "predicted",
           "urgency": "medium",
           "likely_discontinued": false
@@ -1711,7 +1665,7 @@
           "next_window_high": "2027-12-02",
           "confidence": "low",
           "prep_start": "2027-02-14",
-          "days_until_prep": 73,
+          "days_until_prep": 72,
           "prep_basis": "seasonal",
           "urgency": "medium",
           "likely_discontinued": false
@@ -1734,7 +1688,7 @@
           "next_window_high": "2027-06-06",
           "confidence": "high",
           "prep_start": "2027-03-03",
-          "days_until_prep": 90,
+          "days_until_prep": 89,
           "prep_basis": "predicted",
           "urgency": "medium",
           "likely_discontinued": false
@@ -2100,7 +2054,7 @@
           "next_window_high": "2027-05-12",
           "confidence": "low",
           "prep_start": "2027-04-16",
-          "days_until_prep": 134,
+          "days_until_prep": 133,
           "prep_basis": "seasonal",
           "urgency": "low",
           "likely_discontinued": false
@@ -2123,7 +2077,7 @@
           "next_window_high": "2027-06-03",
           "confidence": "low",
           "prep_start": "2027-03-16",
-          "days_until_prep": 103,
+          "days_until_prep": 102,
           "prep_basis": "seasonal",
           "urgency": "low",
           "likely_discontinued": false
@@ -2146,7 +2100,7 @@
           "next_window_high": "2027-01-10",
           "confidence": "low",
           "prep_start": "2027-01-14",
-          "days_until_prep": 42,
+          "days_until_prep": 41,
           "prep_basis": "seasonal",
           "urgency": "medium",
           "likely_discontinued": true
@@ -2169,9 +2123,9 @@
           "next_window_high": "2027-02-09",
           "confidence": "medium",
           "prep_start": "2026-12-03",
-          "days_until_prep": 0,
+          "days_until_prep": -1,
           "prep_basis": "predicted",
-          "urgency": "high",
+          "urgency": "critical",
           "likely_discontinued": true
         },
         {
@@ -2192,10 +2146,10 @@
           "next_window_high": "2026-12-09",
           "confidence": "high",
           "prep_start": "2026-09-05",
-          "days_until_prep": -89,
+          "days_until_prep": -90,
           "prep_basis": "predicted",
           "urgency": "critical",
-          "likely_discontinued": false
+          "likely_discontinued": true
         },
         {
           "title_sample": "2021년 인문사회연구소지원사업 신규과제 재공고(성과확산센터)",
@@ -2215,7 +2169,7 @@
           "next_window_high": null,
           "confidence": null,
           "prep_start": "2027-05-16",
-          "days_until_prep": 164,
+          "days_until_prep": 163,
           "prep_basis": "seasonal",
           "urgency": "low",
           "likely_discontinued": true
@@ -2238,7 +2192,7 @@
           "next_window_high": null,
           "confidence": null,
           "prep_start": "2027-04-16",
-          "days_until_prep": 134,
+          "days_until_prep": 133,
           "prep_basis": "seasonal",
           "urgency": "low",
           "likely_discontinued": true
@@ -2261,37 +2215,13 @@
           "next_window_high": null,
           "confidence": null,
           "prep_start": "2026-11-16",
-          "days_until_prep": -17,
+          "days_until_prep": -18,
           "prep_basis": "seasonal",
           "urgency": "critical",
           "likely_discontinued": true
         }
       ],
-      "action_required": [
-        {
-          "title_sample": "｢인문사회 융합인재양성사업｣ 컨소시엄 선정 공고",
-          "title_normalized": "｢인문사회 융합인재양성사업｣ 컨소시엄 선정",
-          "category": "교육·인력양성사업 > 인문사회 융합인재 양성사업",
-          "occurrences": 3,
-          "first_posted": "2023-04-11",
-          "last_posted": "2025-02-05",
-          "peak_month": 4,
-          "posting_consistency": "stable",
-          "posting_month_stdev": 1.0,
-          "avg_interval_days": 333,
-          "stdev_interval_days": 6.0,
-          "avg_deadline_days": 59.0,
-          "next_predicted": "2026-12-03",
-          "next_window_low": "2026-11-27",
-          "next_window_high": "2026-12-09",
-          "confidence": "high",
-          "prep_start": "2026-09-05",
-          "days_until_prep": -89,
-          "prep_basis": "predicted",
-          "urgency": "critical",
-          "likely_discontinued": false
-        }
-      ],
+      "action_required": [],
       "calendar": [
         [
           {
