@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07 04:55 UTC",
-  "total": 260,
+  "updated_at": "2026-12-07 17:45 UTC",
+  "total": 261,
   "items": [
     {
       "id": 9,
@@ -3578,24 +3578,6 @@
       "is_excluded": false
     },
     {
-      "id": 115,
-      "title": "2026년도 하반기 원자력정책연구사업 재공고",
-      "url": "https://www.nrf.re.kr/biz/info/notice/list",
-      "source": "nrf",
-      "category": "원자력연구개발사업, 원자력진흥",
-      "deadline": "2026-12-07",
-      "posted_date": "2026-07-02",
-      "description": "",
-      "budget": null,
-      "attachments": null,
-      "detail_fetched": true,
-      "is_notified": false,
-      "created_at": "2026-07-04T08:19:46.643362",
-      "notification_logs": [],
-      "is_relevant": false,
-      "is_excluded": true
-    },
-    {
       "id": 325,
       "title": "2027년도 1차 개인기초연구(핵심연구(유형C)) 신규과제 공모",
       "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituDetailView.do?bsnsSn=024758",
@@ -3666,6 +3648,42 @@
       "notification_logs": [],
       "is_relevant": false,
       "is_excluded": true
+    },
+    {
+      "id": 115,
+      "title": "2026년도 하반기 원자력정책연구사업 재공고",
+      "url": "https://www.nrf.re.kr/biz/info/notice/list",
+      "source": "nrf",
+      "category": "원자력연구개발사업, 원자력진흥",
+      "deadline": "2026-12-28",
+      "posted_date": "2026-07-02",
+      "description": "",
+      "budget": null,
+      "attachments": null,
+      "detail_fetched": true,
+      "is_notified": false,
+      "created_at": "2026-07-04T08:19:46.643362",
+      "notification_logs": [],
+      "is_relevant": false,
+      "is_excluded": true
+    },
+    {
+      "id": 340,
+      "title": "2027년도 농촌진흥청 농업과학기술 연구개발사업 신규과제 1차공모",
+      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituDetailView.do?bsnsSn=025097",
+      "source": "iris",
+      "category": "농촌진흥청 > 농촌진흥청",
+      "deadline": null,
+      "posted_date": "2026-12-07",
+      "description": "",
+      "budget": null,
+      "attachments": null,
+      "detail_fetched": true,
+      "is_notified": false,
+      "created_at": "2026-12-07T17:44:56.421074",
+      "notification_logs": [],
+      "is_relevant": false,
+      "is_excluded": false
     },
     {
       "id": 337,
