@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16 08:13 UTC",
-  "total": 263,
+  "updated_at": "2026-12-16 20:32 UTC",
+  "total": 264,
   "items": [
     {
       "id": 9,
@@ -3666,6 +3666,24 @@
       "notification_logs": [],
       "is_relevant": false,
       "is_excluded": true
+    },
+    {
+      "id": 343,
+      "title": "2027년도 스케일업 기술사업화 프로그램 2단계(R&D지원) 신규과제 공고",
+      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituDetailView.do?bsnsSn=025337",
+      "source": "iris",
+      "category": "산업통상부 > 한국산업기술진흥원",
+      "deadline": null,
+      "posted_date": "2026-12-16",
+      "description": "",
+      "budget": null,
+      "attachments": null,
+      "detail_fetched": true,
+      "is_notified": false,
+      "created_at": "2026-12-16T20:31:33.378825",
+      "notification_logs": [],
+      "is_relevant": false,
+      "is_excluded": false
     },
     {
       "id": 342,
