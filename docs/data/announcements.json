@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18 02:58 UTC",
-  "total": 266,
+  "updated_at": "2026-12-18 11:44 UTC",
+  "total": 267,
   "items": [
     {
       "id": 9,
@@ -3681,6 +3681,24 @@
       "detail_fetched": true,
       "is_notified": false,
       "created_at": "2026-12-18T02:58:40.595838",
+      "notification_logs": [],
+      "is_relevant": false,
+      "is_excluded": false
+    },
+    {
+      "id": 346,
+      "title": "2027년 CVC대중견중소기업협력(R&D) 2단계 사업 공고",
+      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituDetailView.do?bsnsSn=024957",
+      "source": "iris",
+      "category": "산업통상부 > 한국산업기술진흥원",
+      "deadline": null,
+      "posted_date": "2026-12-18",
+      "description": "",
+      "budget": null,
+      "attachments": null,
+      "detail_fetched": true,
+      "is_notified": false,
+      "created_at": "2026-12-18T11:43:05.746793",
       "notification_logs": [],
       "is_relevant": false,
       "is_excluded": false
