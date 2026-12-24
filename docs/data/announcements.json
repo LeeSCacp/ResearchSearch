@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23 22:22 UTC",
-  "total": 274,
+  "updated_at": "2026-12-24 03:56 UTC",
+  "total": 275,
   "items": [
     {
       "id": 9,
@@ -3792,6 +3792,24 @@
       "notification_logs": [],
       "is_relevant": false,
       "is_excluded": true
+    },
+    {
+      "id": 354,
+      "title": "2027년도 첨단모달리티 CMC 기반기술 개발 및 활용지원 사업 신규과제 제 1차 공모",
+      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituDetailView.do?bsnsSn=025757",
+      "source": "iris",
+      "category": "분야공모",
+      "deadline": "2027-01-26",
+      "posted_date": "2026-12-24",
+      "description": "과학기술정보통신부 공고 제 2026 – 1191 호 2027 년도 첨단모달리티 CMC 기반기술 개발 및 활용지원 사업 신규과제 제 1 차 공모 과학기술정보통신부가 추진하는 「 첨단모달리티 CMC 기반기술 개발 및 활용지원 사업 」 의 제 1 차 신규과제를 아래와 같이 공모하오니 관심 있는 연구자들의 많은 참여 바랍니다 . 2026 년 12 월 24 일 < 주무부처 > 부총리 겸 과학기술정보통신부 장관 배 경 훈 < 전문기관 > 한국연구재단 이사장 홍 원 화",
+      "budget": null,
+      "attachments": "붙임1. 과제제안요구서(RFP).zip (81.6KB)\n붙임2. 연구개발계획서 및 별첨서류 양식.zip (1178.9KB)\n붙임3. 참고자료.zip (911KB)",
+      "detail_fetched": true,
+      "is_notified": false,
+      "created_at": "2026-12-24T03:56:00.248355",
+      "notification_logs": [],
+      "is_relevant": false,
+      "is_excluded": false
     },
     {
       "id": 345,
