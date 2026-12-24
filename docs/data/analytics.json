@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-24 03:56 UTC",
+  "generated_at": "2026-12-24 12:58 UTC",
   "labels": {
     "interest": {
       "label_kr": "관심 분야 통합",
       "seasonality": {
-        "total": 192,
+        "total": 193,
         "monthly": [
           9,
           38,
@@ -17,30 +17,30 @@
           4,
           2,
           4,
-          6
+          7
         ],
         "peak_month": 3,
         "peak_count": 48,
         "low_month": 10,
         "low_count": 2,
-        "avg_per_month": 16.0,
-        "chi_square": 151.12,
+        "avg_per_month": 16.1,
+        "chi_square": 149.16,
         "seasonality_strength": "strong",
         "cumulative_pct": [
           4.7,
-          24.5,
-          49.5,
-          62.0,
-          69.8,
-          82.3,
-          89.6,
-          91.7,
-          93.8,
-          94.8,
-          96.9,
+          24.4,
+          49.2,
+          61.7,
+          69.4,
+          81.9,
+          89.1,
+          91.2,
+          93.3,
+          94.3,
+          96.4,
           100.0
         ],
-        "peak_window_pct": 57.3
+        "peak_window_pct": 57.0
       },
       "recurring": [
         {
@@ -940,9 +940,9 @@
           34,
           35,
           33,
-          33
+          34
         ],
-        "total": 192,
+        "total": 193,
         "avg_yearly_change": 1,
         "regression_slope": 1.5,
         "current_year_incomplete": true
@@ -2464,7 +2464,7 @@
     "aging": {
       "label_kr": "노화/치매/고령",
       "seasonality": {
-        "total": 8,
+        "total": 9,
         "monthly": [
           2,
           1,
@@ -2477,30 +2477,30 @@
           0,
           0,
           0,
-          0
+          1
         ],
         "peak_month": 4,
         "peak_count": 3,
         "low_month": 5,
         "low_count": 0,
-        "avg_per_month": 0.7,
+        "avg_per_month": 0.8,
         "chi_square": null,
         "seasonality_strength": null,
         "cumulative_pct": [
-          25.0,
-          37.5,
-          50.0,
-          87.5,
-          87.5,
-          100.0,
-          100.0,
-          100.0,
-          100.0,
-          100.0,
-          100.0,
+          22.2,
+          33.3,
+          44.4,
+          77.8,
+          77.8,
+          88.9,
+          88.9,
+          88.9,
+          88.9,
+          88.9,
+          88.9,
           100.0
         ],
-        "peak_window_pct": 50.0
+        "peak_window_pct": 44.4
       },
       "recurring": [],
       "action_required": [],
@@ -2533,9 +2533,9 @@
           1,
           0,
           0,
-          6
+          7
         ],
-        "total": 8,
+        "total": 9,
         "avg_yearly_change": -0.2,
         "regression_slope": -0.2,
         "current_year_incomplete": true
@@ -2563,6 +2563,10 @@
       },
       "top_types": [
         {
+          "name": "한국연구재단",
+          "count": 2
+        },
+        {
           "name": "나노·소재기술개발사업",
           "count": 2
         },
@@ -2573,10 +2577,6 @@
         {
           "name": "생체노화 리프로그래밍 원천기술 개발",
           "count": 2
-        },
-        {
-          "name": "한국연구재단",
-          "count": 1
         },
         {
           "name": "치매의료기술연구개발사업",
