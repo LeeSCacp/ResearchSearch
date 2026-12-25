@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 22:18 UTC",
+  "updated_at": "2026-12-25 03:42 UTC",
   "total": 279,
   "items": [
     {
@@ -3895,9 +3895,15 @@
       "budget": null,
       "attachments": null,
       "detail_fetched": true,
-      "is_notified": false,
+      "is_notified": true,
       "created_at": "2026-12-24T12:54:56.717617",
-      "notification_logs": [],
+      "notification_logs": [
+        {
+          "event": "new",
+          "channel": "email",
+          "success": true
+        }
+      ],
       "is_relevant": true,
       "is_excluded": false
     },
