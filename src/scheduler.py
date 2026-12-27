@@ -152,10 +152,15 @@ async def run_daily_digest() -> dict:
                 posted_date=a.posted_date, description=a.description or "",
             )
 
+        # 수집을 끈 출처(config scraping.sites)의 기존 공고는 메일에서도 제외
+        sites = config.get("scraping", {}).get("sites", {})
+        enabled_sources = [s for s in ("nrf", "ntis", "iris") if sites.get(s, True)]
+
         # ── 1. 신규 섹션: 미발송 + 마감 안 지남 + 최근 등록 + 필터 통과 ──
         new_candidates = (
             session.query(Announcement)
             .filter(Announcement.is_notified == False)
+            .filter(Announcement.source.in_(enabled_sources))
             .all()
         )
         new_items: list[tuple[Announcement, list[str]]] = []
@@ -175,6 +180,7 @@ async def run_daily_digest() -> dict:
             session.query(Announcement)
             .filter(Announcement.deadline.isnot(None))
             .filter(Announcement.deadline >= today)
+            .filter(Announcement.source.in_(enabled_sources))
             .all()
         )
         for ann in active:

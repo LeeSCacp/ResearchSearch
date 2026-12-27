@@ -2,8 +2,10 @@ scraping:
   interval_hours: 6
   sites:
     nrf: true
-    ntis: true
-    iris: true
+    # 1차 범위를 NRF로 축소하면서 끔 (코드와 수집된 데이터는 보존).
+    # 다시 켜면 수집과 다이제스트가 모두 재개된다.
+    ntis: false
+    iris: false
 
 filters:
   # 포함 키워드: 제목·분야에서 매칭되면 알림 대상

@@ -75,7 +75,10 @@ def test_digest_logic() -> bool:
     tmp_db = os.path.join(tempfile.mkdtemp(), "digest_test.db")
     real_load = sched.load_config
     base_cfg = real_load()
-    test_cfg = {**base_cfg, "database": {"path": tmp_db}}
+    # 샘플이 세 출처를 모두 쓰므로 운영 설정과 무관하게 전부 켠 상태로 검증
+    all_sites = {"nrf": True, "ntis": True, "iris": True}
+    test_cfg = {**base_cfg, "database": {"path": tmp_db},
+                "scraping": {**base_cfg.get("scraping", {}), "sites": all_sites}}
     sched.load_config = lambda: test_cfg
 
     # 시각 고정: KST 10시로 강제 (09시 게이트 통과) — 게이트 자체는 실환경에서 검증됨
@@ -132,6 +135,25 @@ def test_digest_logic() -> bool:
         captured.clear()
         asyncio.run(sched.run_daily_digest())
         checks.append(("같은 날 재실행 시 미발송", "html" not in captured))
+        session.close()
+
+        # ── 3차: NTIS·IRIS를 끈 설정 → 해당 출처 공고는 신규·리마인더 모두 제외 ──
+        tmp_db2 = os.path.join(tempfile.mkdtemp(), "digest_test_nrf_only.db")
+        nrf_only_cfg = {**base_cfg, "database": {"path": tmp_db2},
+                        "scraping": {**base_cfg.get("scraping", {}),
+                                     "sites": {"nrf": True, "ntis": False, "iris": False}}}
+        sched.load_config = lambda: nrf_only_cfg
+        session = get_session(init_db(tmp_db2))
+        for a in _make_sample_announcements(today):
+            session.add(a)
+        session.commit()
+        captured.clear()
+        asyncio.run(sched.run_daily_digest())
+        only_new = [t for t, _ in captured.get("new", [])]
+        checks += [
+            ("출처 끔: 신규는 NRF 1건만", len(only_new) == 1 and "인문사회연구소" in only_new[0]),
+            ("출처 끔: NTIS·IRIS 리마인더 없음", captured.get("rem", []) == []),
+        ]
 
         for name, passed in checks:
             print(f'  {"OK " if passed else "FAIL"} {name}')
