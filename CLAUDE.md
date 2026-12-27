@@ -57,7 +57,7 @@
   본문 매칭을 아직 기대하는 옛 테스트이므로, 재개할 때 테스트를 고치면 된다
 
 ### 재개 절차
-1. `git pull --rebase origin main` (중단 시점 기준 로컬이 490커밋 뒤처짐, 원격 변경은 `docs/data/`뿐)
+1. `git pull --rebase origin main` (중단 시점에 로컬과 원격을 맞춰 두었으므로 보통은 바뀐 것이 없다)
 2. A·B 수정 → 서로 다른 URL 수가 공고 수와 같은지 확인 → 5년치 재수집
 3. `gh workflow enable scrape.yml --repo LeeSCacp/ResearchSearch`로 예약 실행 켜기
 4. 아래 "남은 작업" 표의 2번부터 진행
